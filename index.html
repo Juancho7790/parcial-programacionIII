@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programación III</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Sistema de informacion de estudiantes</h1>
+    </div>
+    <div class="datos"> 
+        <form id="formEstudiantes">
+            <label>Nombres: </label> 
+            <input type="text" id="nombres" required> 
+            <br><br>
+            <label>Apellidos: </label> 
+            <input type="text" id="apellidos" required>
+            <br><br>
+            <label>Edad: </label> 
+            <input type="number" id="edad" required>
+            <br><br>
+            <label>Carrera:</label>
+            <select id="carreras" required>
+                <option value="0">--Seleccione una opción--</option>
+            </select>
+            <br><br>
+            <label>Estrato:</label>
+            <input type="number" id="estrato" min="1" max ="8" required>
+            <br><br>
+            <button type="submit">Guardar</button>
+        </form>
+        <div class="datos">
+            <h2>Lista de Estudiantes</h2>
+
+            <table id="tablaEstudiantes">
+                <tbody>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombres</th>
+                            <th>Apellidos</th>
+                            <th>Edad</th>
+                            <th>Carrera</th>
+                            <th>Estrato</th>
+                        </tr>
+                    </thead>
+                </tbody>
+            </table>
+        </div>
+        <div class="card">
+            <h2>Eliminar Estudiante</h2>
+            <label>ID del estudiante a eliminar:</label>
+            <input type="number" id="idEliminar">
+            <button onclick="eliminarEstudiante()">Eliminar</button>
+
+            <p id="mensajeEliminar"></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
